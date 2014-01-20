@@ -1,4 +1,3 @@
-* [[Proposed Wikipedia Page]]
 * Comics
   * [[Characters]]
   * [[Cultural References]]
@@ -6,3 +5,6 @@
   * [[History]]
   * [[Obituary]]
   * [[Stats]]
+* Sources
+  * [SMBHQ NC](http://smbhq.com/nc)
+  * [[Proposed Wikipedia Page]]
