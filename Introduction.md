@@ -1,6 +1,3 @@
-
-## Introduction
-
 Hi there, and welcome to Neglected Mario Characters. I'm Jay Resop, creator and webmaster of the site. In case you are new to the site, this page is made to help get you up to speed on what's going on around here.
 
 Here are some quick facts to help you out.
@@ -11,7 +8,7 @@ Here are some quick facts to help you out.
 * In the begining, back when the site was young, it was mainly just a text based site. However, as new ideas came into my head, I added new things.
 * In 1998, Neglected Mario Characters introduced the world's first Internet Sprite Based comic. If it wasn't the first, then it was at least the first well documented Sprite Based comic.
 
-The comics at NC are ususally set during Mario games. They include a small cast of original characters, which can be found here: [[Cast of Characters|]]
+The comics at NC are ususally set during Mario games. They include a small cast of original characters, which can be found here: [[Characters]]
 
 You can find the NC comics in the website archives below. It is best to read the comics in the order in which they were made, because many times I use recuring jokes and themes from older comics. Why? Because recuring jokes are funny. Here is the order of the comic series.
 
@@ -23,3 +20,5 @@ You can find the NC comics in the website archives below. It is best to read the
 6. The NC/SSS Crossover Mach 2
 7. NC Chronicles
 8. The Lord of the Wings
+
+[Now go read the comics!](http://bibanon.github.io/Neglected-Mario-Characters)
