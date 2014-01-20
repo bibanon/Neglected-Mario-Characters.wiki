@@ -1,4 +1,5 @@
-==Running Jokes==
+(fix all image links to link to our Github pages)
+
 [[Image:Ncearthexplode1.gif|right]]
 [[Image:Ncearthexplode2.gif|right]]
 [[Image:Ncearthexplode3.gif|right]]
