@@ -2,7 +2,7 @@
 
 This site is a perfect example of a popular site made for fun by two little kids, and their success in creating a fun website with many loyal fans. However, it also frames the slow, crushing decline that came when the Web 2.0 revolution, combined with a grittier, 4chan-influenced culture swamped the internets, right when the admins were least able to compete. We saved it here due to it's unclear status, to organize it better, and to get rid of the garish background.
 
-[BA Neglected Mario Characters Mirror](http://bibanon.github.io/Neglected-Mario-Characters/)
+Before checking out the comics, check out Jay Resop's [[Introduction]] page first. Then head on to the [BA Neglected Mario Characters Mirror](http://bibanon.github.io/Neglected-Mario-Characters/) on Github Pages.
 
 ### 1up's section of Neglected Mario Characters
 
@@ -12,34 +12,9 @@ This site is a perfect example of a popular site made for fun by two little kids
 
 Source: [Will Strip for Games, 1up, 2005](http://www.1up.com/features/strip-games)
 
-## Introduction
-
-Hi there, and welcome to Neglected Mario Characters. I'm Jay Resop, creator and webmaster of the site. In case you are new to the site, this page is made to help get you up to speed on what's going on around here.
-
-Here are some quick facts to help you out.
-
-* NC is short for Neglected Mario Characters. No one knows why the "M" is missing.
-* NC comics are spelt "comix" in a lame attempt to be "cool". Hey, I started these things 7 years ago, give me a break, heh.
-* Neglected Mario Characters focuses on the characters in Mario games that are, well, neglected. For simplicity purposes, we take this to mean all characters except for Mario.
-* In the begining, back when the site was young, it was mainly just a text based site. However, as new ideas came into my head, I added new things.
-* In 1998, Neglected Mario Characters introduced the world's first Internet Sprite Based comic. If it wasn't the first, then it was at least the first well documented Sprite Based comic.
-
-The comics at NC are ususally set during Mario games. They include a small cast of original characters, which can be found here: [[Cast of Characters|]]
-
-You can find the NC comics in the website archives below. It is best to read the comics in the order in which they were made, because many times I use recuring jokes and themes from older comics. Why? Because recuring jokes are funny. Here is the order of the comic series.
-
-1. The EVIL-Luigi Series
-2. The Mushroom Wars
-3. Bill and Fred's Quazi-Mediocre Adventure
-4. The NC/SSS Crossover
-5. Mario Busters
-6. The NC/SSS Crossover Mach 2
-7. NC Chronicles
-8. The Lord of the Wings
-
 ## Website Archives
 
-This is the [BA Neglected Mario Characters Mirror](http://bibanon.github.io/Neglected-Mario-Characters/) on Github Pages. This is based on a (lost) updated version of NC that MetalMan made in protest of SMBHQ's money making policies. Eventually we will convert the format into Github Pages Jekyll Markdown, but that's a project for another day.
+[BA Neglected Mario Characters Mirror](http://bibanon.github.io/Neglected-Mario-Characters/) was backed up to Github Pages. This is based on a (lost) updated version of NC that MetalMan made in protest of SMBHQ's money making policies. Eventually we will convert the format into Github Pages Jekyll Markdown, but that's a project for another day.
 
 The Bibliotheca Anonoma used HTTrack to create complete website archives with all the webcomics inside them, in the very likely case that their original host servers close down. Just download them, and open the `index.html` webpage inside with Chrome.
 
