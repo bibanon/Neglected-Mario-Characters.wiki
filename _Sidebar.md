@@ -1,3 +1,4 @@
+* [[Home]]
 * Comics
   * [[Characters]]
   * [[List of NC Comic Series]]
