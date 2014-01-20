@@ -4,12 +4,6 @@ This site is a perfect example of a popular site made for fun by two little kids
 
 [BA Neglected Mario Characters Mirror](http://bibanon.github.io/Neglected-Mario-Characters/)
 
-## History
-
-Two friends engrossed in the early internet decided to come together to make a little Mario fansite on the internet called the Super Mario Brothers HeadQuarters (SMBHQ). Jay Resop  As time progressed, the site became huge and hosted many little sites within it.
-
-As Jay and his friends entered college and ran out of time to keep the once glorious site updated, SMBHQ began to decline and so did Jay's enthusiasm. Some fans, like MetalMan and Sean Kelly have taken up the attempt to restart what Jay left behind, but all they had left was a relic, overshadowed by superior sites. Due to Kyle Orland's incessant attempts at futile monetization, SMBHQ has now lost it's fanbase and is in grave danger of deletion. The full story about SMBHQ is recorded in the [[forum posts|Infighting]] and MetalMan's [[Obituary]], lamenting the fate of SMBHQ.
-
 ### 1up's section of Neglected Mario Characters
 
 > "Though Penny Arcade's launch was important for the juggernaut the strip would eventually become, in one sense it was simply going along the road already established by Polymer City Chronicles and PvP. The next real milestone in gaming webcomics was thus the September 1998 debut of Neglected Mario Characters, the first sprite comic.
@@ -52,9 +46,3 @@ The Bibliotheca Anonoma used HTTrack to create complete website archives with al
 * [Complete Google Drive Backup](https://drive.google.com/file/d/0B7WYx7u6HJh_ckFSbkFiZ2FfcGM/edit?usp=sharing)
 
 In case the Google Drive links go down, the archives are also stored in this wiki's git repository, under the `Files/` folder. You can access that by cloning this git repository. Sadly, Github doesn't allow large file download on their servers.
-
-## External Links
-
-* [MetalMan's unofficial mirror of NC](http://nc.metalman88.com/index2.html)
-* [The original site, covered with ads](http://www.smbhq.com/nc/)
-* [The mess that was SMBHQ](http://www.smbhq.com)

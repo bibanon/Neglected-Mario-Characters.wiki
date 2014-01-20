@@ -10,5 +10,7 @@
   * [[Obituary]]
   * [[Stats]]
 * Sources
+  * [MetalMan's unofficial mirror of NC](http://nc.metalman88.com/index2.html)
   * [SMBHQ NC](http://smbhq.com/nc)
   * [[Proposed Wikipedia Page]]
+  * [SMBHQ](http://www.smbhq.com)
