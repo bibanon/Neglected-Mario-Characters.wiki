@@ -1,3 +1,9 @@
+Two friends engrossed in the early internet decided to come together to make a little Mario fansite on the internet called the Super Mario Brothers HeadQuarters (SMBHQ). Jay Resop  As time progressed, the site became huge and hosted many little sites within it.
+
+As Jay and his friends entered college and ran out of time to keep the once glorious site updated, SMBHQ began to decline and so did Jay's enthusiasm. Some fans, like MetalMan and Sean Kelly have taken up the attempt to restart what Jay left behind, but all they had left was a relic, overshadowed by superior sites. Due to Kyle Orland's incessant attempts at futile monetization, SMBHQ has now lost it's fanbase and is in grave danger of deletion. The full story about SMBHQ is recorded in the [[forum posts|Infighting]] and MetalMan's [[Obituary]], lamenting the fate of SMBHQ.
+
+## Timeline
+
 *Written by Sean Kelly*
 
 * **The Beginning Phase** (1997 - 2001): Kyle was webmaster from the start of the site in August 1997 until he stepped down in October 2001. At the time Kyle stepped down, the updates were FAR less frequent than they are now (i.e. once every three months).
