@@ -1,9 +1,3 @@
-## Maintainers of NC
-
-* Jay Resop (1998-2008)
-* Sean Kelly (2008-2009)
-* MetalMan (2009-) *Incumbent*
-
 ## History of SMBHQ
 
 *Written by Sean Kelly*
@@ -16,6 +10,12 @@
 * **The Weekly Phase** (2007 - 2009): I had a renewed commitment to the site and tried to make sure to update the site once a week. I manage to keep it up for about two years.
 * **The Current Phase** (2009 - Present): There are many reasons for why the updates have gone back to being bi-weekly or less, however it essentially boils down to the fact that I am now in my late 20s and life is beginning to take over big time.
 
+### Maintainers of NC
+
+* Jay Resop (1998-2008)
+* Sean Kelly (2008-2009)
+* MetalMan (2009-) *Incumbent*
+
 ### Credits
 
 *incomplete, we need to add a list of their contributions too*
@@ -24,7 +24,6 @@
   * Evil Luigi
   * (misc. shorts)
 * Lord Reid
-  *
 * Sean Kelly
   * (misc. shorts)
 * MetalMan
