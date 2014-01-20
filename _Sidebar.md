@@ -1,5 +1,6 @@
 * Comics
   * [[Characters]]
+  * [[List of NC Comic Series]]
   * [[Cultural References]]
 * Website History
   * [[History]]
