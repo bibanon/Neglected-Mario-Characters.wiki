@@ -5,6 +5,8 @@ co-stars. However, their appearances, usually depicted by
 mainly from the *[Super Mario Bros.](Super Mario Bros. "wikilink")* NES
 games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
 
+(the wikilinks need to be deleted and the images linked to the Github Pages site)
+
 ### Main Characters
 
 -   ![](Ncbill.gif "fig:Ncbill.gif") **Bill The Extra Guy** (First
