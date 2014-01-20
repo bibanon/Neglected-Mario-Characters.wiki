@@ -1,5 +1,3 @@
-## History of SMBHQ
-
 *Written by Sean Kelly*
 
 * **The Beginning Phase** (1997 - 2001): Kyle was webmaster from the start of the site in August 1997 until he stepped down in October 2001. At the time Kyle stepped down, the updates were FAR less frequent than they are now (i.e. once every three months).
