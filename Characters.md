@@ -1,6 +1,3 @@
-Characters
-----------
-
 In spite of the strip's title, most of the characters were created
 exclusively for the strip, rather than Mario's underappreciated
 co-stars. However, their appearances, usually depicted by
