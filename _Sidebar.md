@@ -4,4 +4,5 @@
   * [[Cultural References]]
 * Website History
   * [[History]]
+  * [[Obituary]]
   * [[Stats]]
