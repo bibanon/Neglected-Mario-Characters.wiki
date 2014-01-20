@@ -1,5 +1,6 @@
 ## Summary
------------------------------------------------------------------
+| 	| |
+|:------|--------------:|
 | Measuring since …				| 13 July 1998	|
 | Total number of page views up till now	| 1,322,020	|
 | Busiest day so far				| 18 April 2006	|
