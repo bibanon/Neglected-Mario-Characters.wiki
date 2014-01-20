@@ -2,6 +2,8 @@ Around the end of the SMBHQ, MetalMan and Sean Kelly, the last remaining admins 
 
 As the site declined and it's fate fell uncertain with Sean and Jay giving up, MetalMan, exasperated at the growing problems with SMBHQ, decided to move Neglected Mario Characters and SSS to his own site. Sean later closes SMBHQ for good, and all that is left is a mere archive with inlined webpages.
 
+This is a more organized record that is derived from the [SMBHQ Forums.](http://www.vgf.com/forums/forums/super-mario-bros-hq.128/)
+
 ## Site suggestions (04-16-2009)
 
 *Sean Kelly asks the community what can be done to improve SMBHQ.*
