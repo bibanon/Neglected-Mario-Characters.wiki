@@ -1,7 +1,9 @@
--<img src="http://i.imgur.com/KaOsgph.png" alt="BA Logo" height="200" width="200"> 
+<img src="http://i.imgur.com/KaOsgph.png" alt="BA Logo" height="200" width="200"> 
 
-BA Neglected Mario Characters
-=============================
+**Bibliotheca Anonoma**
+
+Neglected Mario Characters
+==========================
 
 * [[Home]]
 * [[Introduction]]
