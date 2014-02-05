@@ -1,6 +1,6 @@
 <img src="http://i.imgur.com/KaOsgph.png" alt="BA Logo" height="200" width="200"> 
 
-**Bibliotheca Anonoma**
+<center>**Bibliotheca Anonoma**</center>
 
 Neglected Mario Characters
 ==========================
