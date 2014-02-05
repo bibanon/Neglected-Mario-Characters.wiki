@@ -20,4 +20,4 @@ The Bibliotheca Anonoma used HTTrack to create complete website archives with al
 
 * [Complete Google Drive Backup](https://drive.google.com/file/d/0B7WYx7u6HJh_ckFSbkFiZ2FfcGM/edit?usp=sharing)
 
-In case the Google Drive links go down, the archives are also stored in this wiki's git repository, under the `Files/` folder. You can access that by cloning this git repository. Sadly, Github doesn't allow large file download on their servers.
+In case the Google Drive links go down, the archives are also stored in this wiki's git repository, under the `Files/` folder. You can access that by [cloning this git repository.](https://github.com/bibanon/Neglected-Mario-Characters)
