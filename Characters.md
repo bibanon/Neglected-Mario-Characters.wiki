@@ -9,7 +9,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
 
 ### Main Characters
 
--   ![](Ncbill.gif "fig:Ncbill.gif") **Bill The Extra Guy** (First
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/ibill.gif "fig:Ncbill.gif") **Bill The Extra Guy** (First
     Appearance - The EVIL-Luigi Story, Part 2) - Bill is, well, an Extra
     Guy. Born in [Sub-Con](Subcon "wikilink"), he's spent his whole life
     being an obscure character in *Super Mario Bros. 2* and doesn't
@@ -24,7 +24,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     [2004](2004 "wikilink") by Captain Churro. His appearance resembles
     that of a Pidgit from *[Super Mario Bros.
     2](Super Mario Bros. 2 "wikilink")*.
--   ![](Ncfred.gif "fig:Ncfred.gif") **Fred The Spanyard** (First
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/ifred.gif "fig:Ncfred.gif") **Fred The Spanyard** (First
     Appearance - The EVIL-Luigi Story, Part 3) - Born somewhere in the
     Isles of Span on [Popstar](Pop Star (Kirby) "wikilink"), he's a
     Spanyard. He's crazy, angry, and loves to fight. He's Fred. While
@@ -37,7 +37,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     no known relatives and some have guessed that he is the last of the
     Spanyard race. He loves tacos. A lot. His appearance resembles that
     of a Buggzy from the *Kirby* games.
--   ![](Ncdonez.gif "fig:Ncdonez.gif") **Dr. Donez** (First Appearance -
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/idonez.gif "fig:Ncdonez.gif") **Dr. Donez** (First Appearance -
     Bill and Fred's Quazi-Mediocre Adventure, Part 10) - Dr. Donez, a
     native of Sub-Con, is an evil genius. Great for coming up with crazy
     inventions and crazy plans. But he's not a REAL evil genius. He's
@@ -49,7 +49,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     runs an [advice column](http://www.smbhq.com/nc/askdrd.html). His
     appearance resembles that of a Tweeter from *Super Mario Bros. 2*.
     In fact, he was the second Tweeter in the game.
--   ![](Ncchurro.gif "fig:Ncchurro.gif") **Captain Churro** (First
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/ichurro.gif "fig:Ncchurro.gif") **Captain Churro** (First
     Appearance - The NC/SSS Crossover Mach 2, Part 1) - Captain Churro
     is insane. Really insane. In fact, no one knows why he's a Captain.
     Like Phone, he has Cloneish qualities. His personally is a little
@@ -63,7 +63,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     enjoys to "Fly Away!!!" He currently serves as the president of
     Neglected Characters. Like Donez, he is a Tweeter, but with a
     different color scheme.
--   ![](Ncjill.gif "fig:Ncjill.gif") **Jill the Extra Gal** (First
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/ijill.gif "fig:Ncjill.gif") **Jill the Extra Gal** (First
     Appearance - The NC/SSS Crossover Mach 2, Part 4) - Jill, is well,
     an Extra Gal. If little is known about many of the Neglected
     Characters, practically nothing is known about Jill. She seems quiet
@@ -76,25 +76,25 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
 
 ### Secondary Characters
 
--   ![](Nccitrus.gif "fig:Nccitrus.gif") **Citrus Man** (First
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/icitrus.gif "fig:Nccitrus.gif") **Citrus Man** (First
     Appearance - The Mushroom Wars, Part 12) - Citrus Man actually
     [Mario](Mario "wikilink"), in his Raccoon Suit from *[Super Mario
     Bros. 3](Super Mario Bros. 3 "wikilink")*, under the temporary
     effects of amnesia whenever he receives a bump on the head. When he
     is Citrus Man, he fights for good and against evil. He's a very
     honorable person who fights for the little guy.
--   ![](Ncgooba.gif "fig:Ncgooba.gif") **Gooba the Goomba** (First
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/igooba.gif "fig:Ncgooba.gif") **Gooba the Goomba** (First
     Appearance - Bill and Fred's Quazi-Mediocre Adventure, Part 4) - As
     the names suggests, Gooba is a Goomba. Simply a servent to greater
     master. Be it Bowser or Kyle, Gooba gets pushed around a lot. But he
     doesn't mind too much. The pay is good and so is the vacation. The
     only bad part is getting stomped on by Mario all the time. But
     what's he going to do? He's a Goomba. The answer? Not much.
--   ![](Nclemmy.gif "fig:Nclemmy.gif") **Lemmy The
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/ilemmy.gif "fig:Nclemmy.gif") **Lemmy The
     [Lemming](Lemmings (game) "wikilink")** (First Appearance - Mario
     Busters, Part 5) - For more information about Lemmy, check out
     [SNSS](http://www.smbhq.com/users/snss).
--   ![](Ncmag.gif "fig:Ncmag.gif") **General Magruder** (First
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/imag.gif "fig:Ncmag.gif") **General Magruder** (First
     Appearance - NC Chronicles \#2) - Magruder is the lost child of a
     group of three brothers born in the Mushroom Kingdom. While his
     brothers tend to get into trouble, or start trouble, all the time,
@@ -107,7 +107,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     spreading, and some have rumored that he has never lost a fight.
     Magruder's appearance is based on a Hammer Bro from *[Super Mario
     Bros. 3](Super Mario Bros. 3 "wikilink")*.
--   ![](Ncredox.gif "fig:Ncredox.gif") **Redox** (First Appearance - NC
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/iredox.gif "fig:Ncredox.gif") **Redox** (First Appearance - NC
     Chronicles \#4) - A mysterious character who hides in the darkness,
     Redox is a ninja. So far he has been seen rarely, mostly working
     undercover and away from watching eyes. He claims to be a member of
@@ -117,7 +117,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     he currently acts as the entire police force in NC Land, stopping
     bad jokes from happening. His origins are still unknown at this
     time.
--   ![](Ncbiggsnwedge.gif "fig:Ncbiggsnwedge.gif") **Biggs and Wedge**
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/ibiggsnwedge.gif "fig:Ncbiggsnwedge.gif") **Biggs and Wedge**
     (First Appearance - The NC/SSS Crossover Mach 2, Part 5) - As
     guardians of the Forest of Illusion, the odd duo of Biggs and Wedge
     make it their goal to prevent the escape of anyone who finds their
@@ -125,7 +125,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     They like to talk. A lot. They are two specimens of Ninji from
     *Super Mario Bros. 2*. It is still unknown where these two mischief
     makers came from.
--   ![](Ncnarrativeguy.gif "fig:Ncnarrativeguy.gif") **Narrative Guy**
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/inarrativeguy.gif "fig:Ncnarrativeguy.gif") **Narrative Guy**
     (First Appearance - The NC/SSS Crossover Mach 2, Part 5) - As a
     member of the Neglected Neglected Characters, the aptly-named
     Narrative Guy (a grey [Shy Guy](Shy Guy "wikilink")) gives a face to
@@ -137,7 +137,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
 
 ### Villains
 
--   ![](Ncbutch.gif "fig:Ncbutch.gif") **Darth Butch** (First Appearance
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/ibutch.gif "fig:Ncbutch.gif") **Darth Butch** (First Appearance
     - The EVIL-Luigi Story, Part 1) - Little is known about
     [Luigi](Luigi "wikilink")'s alter ego. Darth Butch is evil on a
     molecular level. He has mastered an ancient skill called the "Worse"
@@ -145,7 +145,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     Butch after being "Player 2" for so long. With the exception of a
     cameo in the second NC/SSS crossover, he has not appeared in the
     strip since the Evil Luigi storyline.
--   ![](Ncphone.gif "fig:Ncphone.gif") **Phone The Clone** (First
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/iphone.gif "fig:Ncphone.gif") **Phone The Clone** (First
     Appearance - The Mushroom Wars, Part 4) - Phone, an inverted recolor
     of Toad, is a Clone, simply put. But what exactly IS a clone? No one
     really knows. Clones are a sort of mixture between artificial life
@@ -155,7 +155,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     created by [Bowser](Bowser "wikilink") and [Luigi](Luigi "wikilink")
     to be used as a weapon against [Mario](Mario "wikilink") during *The
     Mushroom Wars.*
--   ![](Ncexec.gif "fig:Ncexec.gif") **Prof. Executrain** (First
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/iexec.gif "fig:Ncexec.gif") **Prof. Executrain** (First
     Appearance - Back To School) - Born in the Mushroom Kingdom, Prof.
     Executrain, who has the appearance of a Boomerang Bro, is the
     arch-nemisis of Dr. Donez. He's everything that Dr. Donez isn't.
@@ -169,7 +169,7 @@ games or *[Kirby's Adventure](Kirby's Adventure "wikilink")*.
     weapon is the powerful Philips Screwdriver. Prof. Executrain has two
     brothers, Zadok and Magruder. It is believed that he hasn't seen
     either brother in years.
--   ![](Nczadok.gif "fig:Nczadok.gif") **Colonel Zadok the Huntmaster**
+-   ![](http://bibanon.github.io/Neglected-Mario-Characters/izadok.gif "fig:Nczadok.gif") **Colonel Zadok the Huntmaster**
     (First Appearance - Mario Busters, Part 10) - Born in the Mushroom
     Kingdom, Zadok is a Huntmaster. But not just any old Huntmaster.
     He's THE Huntmaster. Master of the Hunt. He's an expert explorer,
