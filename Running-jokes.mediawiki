@@ -1,5 +1,3 @@
-(fix all image links to link to our Github pages)
-
 [[http://bibanon.github.io/Neglected-Mario-Characters/nsdos/nsdos6066.png]]<br>
 [[http://bibanon.github.io/Neglected-Mario-Characters/nsdos/nsdos6067.png]]<br>
 [[http://bibanon.github.io/Neglected-Mario-Characters/nsdos/nsdos6068.png]]
