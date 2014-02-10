@@ -1,8 +1,8 @@
 (fix all image links to link to our Github pages)
 
-[[http://bibanon.github.io/Neglected-Mario-Characters/nsdos/nsdos6066.png|center]]
-[[http://bibanon.github.io/Neglected-Mario-Characters/nsdos/nsdos6067.png|center]]
-[[http://bibanon.github.io/Neglected-Mario-Characters/nsdos/nsdos6068.png|center]]
+[[http://bibanon.github.io/Neglected-Mario-Characters/nsdos/nsdos6066.png]]
+[[http://bibanon.github.io/Neglected-Mario-Characters/nsdos/nsdos6067.png]]
+[[http://bibanon.github.io/Neglected-Mario-Characters/nsdos/nsdos6068.png]]
 * Scenes where Earth spontaneously blows up, always shown in three consecutive frames. The first shows a picture of the moon, Earth, and outer space, with respective captions. The second shows an explosion over Earth with "Explode!" written in it. The third frame shows just the moon and space remaining. This usually happens when a character needs to come up with an idea, and decides to avoid it altogether by having Earth blow up.<br>
 
 * Mario posing as Citrus Man.
