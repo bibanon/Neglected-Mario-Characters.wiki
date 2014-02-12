@@ -1,6 +1,8 @@
 **Neglected Mario Characters** was a popular little Mario-based webcomic site on the early days of the internet, created by Jay Resop of SMBHQ in his free time in highschool. It was an intensely popular site with a large fanbase, gaining over 200,000 views at it's height in 2004. The comics are quite funny and exciting, and were the first popular "sprite" comics.
 
-This site is a perfect example of a popular site made for fun by two little kids, and their success in creating a fun website with many loyal fans. However, it also frames the slow, crushing decline that came when the Web 2.0 revolution swamped the internets, right when the admins were least able to compete. We saved it here due to it's unclear status, to organize it better, and to get rid of the garish background. We also archived a massive deleted page from Wikipedia that detailed every nuance of the comic.
+This site is a perfect example of a popular site made for fun by two little kids, and their success in creating a fun website with many loyal fans. However, it also frames the slow, crushing decline that came when the Web 2.0 revolution swamped the internets, right when the admins were least able to compete. 
+
+The Bibliotheca Anonoma has archived NC due to it's unclear status, for better organization, and to get rid of the garish background. This wiki also contains content from a massive deleted page from Wikipedia that detailed every nuance of the comic, down to frame-by-frame cultural references.
 
 Before checking out the comics, check out Jay Resop's [[Introduction]] page first. Then head on to the [BA Neglected Mario Characters Mirror](http://bibanon.github.io/Neglected-Mario-Characters/) on Github Pages.
 
