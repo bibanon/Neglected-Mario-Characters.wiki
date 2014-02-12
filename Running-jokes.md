@@ -12,12 +12,12 @@
   * He often is honest, mentioning his schoolwork, but he sometimes shows himself playing the latest Mario game released or some random [Final Fantasy](http://en.wikipedia.org/wiki/Final Fantasy) title, most often [Final Fantasy VI](http://en.wikipedia.org/wiki/Final Fantasy VI).
 * **The "Crystal of Restop" effect.**
   * Originally conceived in the Mushroom Wars, this is what gives Citrus Man and Captain Churro their powers.  The gag works similar to the Dr. Donez close-up gag, but the frame with the close up looks something like this: "Gag recipient's name" at the top and a close-up of the character in the middle.  On the left-hand side, a caption reads "I am the defender of all that is (adjective) and (adjective).  On the right-hand side a caption reads "I stand for (noun), (noun), and a nice, (adjective) (container) of (liquid)."  (Although, in more recent episodes, the glass of liquid was replaced with just a generic noun).
-* **The fact that [Luigi](http://en.wikipedia.org/wiki/Luigi) is not appearing in the story (although, technically, he ''is'' appearing to be pointed out that he's not appearing). **
+* **The fact that [Luigi](http://en.wikipedia.org/wiki/Luigi) is not appearing in the story (although, technically, he ''is'' appearing to be pointed out that he's not appearing).**
   * This is an obvious jeer at [Nintendo](http://en.wikipedia.org/wiki/Nintendo) for not having Luigi as a playable character or only giving him minor roles in important Mario games (''[Super Mario 64](http://en.wikipedia.org/wiki/Super Mario 64)'' and ''[Super Mario Sunshine](http://en.wikipedia.org/wiki/Super Mario Sunshine)'' in the former case, and ''[Super Mario World 2: Yoshi's Island](http://en.wikipedia.org/wiki/Super Mario World 2: Yoshi's Island)'' and ''[Super Mario RPG](http://en.wikipedia.org/wiki/Super Mario RPG)'' in the latter).
-* **"[Al Gore](http://en.wikipedia.org/wiki/Al Gore)?" **
+* **"[Al Gore](http://en.wikipedia.org/wiki/Al Gore)?"**
   * This is Bill's catch phrase. He often says it when he is asked to think of someone who may be helpful or harmful to him and to the NC's as a whole.
 * **Literal running gags which usually involve Churro just running.**
-  * Sometimes, these are called "Gags about running."  This is evident in the 50th Short and the 2004 NC Presidential Election.
+  * Sometimes, these are called _"Gags about running."_  This is evident in the 50th Short and the 2004 NC Presidential Election.
 * **Breaking the [fourth wall](http://en.wikipedia.org/wiki/fourth wall).**
   * An example of this is in [Bill and Fred's Quazi-Mediocre Adventure](http://bibanon.github.io/Neglected-Mario-Characters/comixm.html#Bandf),  when Fred says something about the environment, Bill says "It must be what Jay Resup thinks (that) looks like." Then Fred says "Didn't we already kill Jay Resup?" In this, Bill talks of the author Jay, and Fred is talking about the character Jay.
 * **Fred vs. the Kirby family. Fred, for some reason, always blows up kirby within five frames. Possibly because he was defeated by "Jirby" on planet Popstar.**
