@@ -12,7 +12,7 @@ Neglected Mario Characters
   * [[List of NC Comic Series]]
   * [[Cultural References]]
   * [[Running Jokes]]
-* Website History
+* SMBHQ History
   * [[History]]
   * [[Infighting]]
   * [[Obituary]]
