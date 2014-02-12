@@ -1,4 +1,4 @@
-*This obituary for SMBHQ was written by an important and constant user of the site, reminiscing on it's storied past and bemoaning what it had become by 2006.*
+*This obituary for SMBHQ was written by MetalMan an important and constant admin of the site, reminiscing on it's storied past and bemoaning what it had become by 2006.*
 
 ## Obituary
 
