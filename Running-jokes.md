@@ -20,7 +20,9 @@
   * Sometimes, these are called _"Gags about running."_  This is evident in the 50th Short and the 2004 NC Presidential Election.
 * **Breaking the [fourth wall](http://en.wikipedia.org/wiki/fourth wall).**
   * An example of this is in [Bill and Fred's Quazi-Mediocre Adventure](http://bibanon.github.io/Neglected-Mario-Characters/comixm.html#Bandf),  when Fred says something about the environment, Bill says "It must be what Jay Resup thinks (that) looks like." Then Fred says "Didn't we already kill Jay Resup?" In this, Bill talks of the author Jay, and Fred is talking about the character Jay.
-* **Fred vs. the Kirby family. Fred, for some reason, always blows up kirby within five frames. Possibly because he was defeated by "Jirby" on planet Popstar.**
-* **The game ''[Mario Is Missing](http://en.wikipedia.org/wiki/Mario Is Missing)'' is Jay's least favorite game, and thus he makes fun of it quite often in NC Comix.**
+* **Fred vs. the Kirby family.
+  * Fred, for some reason, always blows up kirby within five frames. Possibly because he was defeated by "Jirby" on planet Popstar.**
+* **The game [Mario Is Missing](http://en.wikipedia.org/wiki/Mario Is Missing)**
+  * It is Jay's least favorite game, and thus he makes fun of it quite often in NC Comix.
 * **The Neglected Neglected Characters often make appearances.**
   * These characters are the ones that even Jay neglected to put in his comics.  They include a Blue Virus from [Dr. Mario](http://en.wikipedia.org/wiki/Dr. Mario) who speaks with a quasi-Jamaican accent and [ebonics](http://en.wikipedia.org/wiki/ebonics) (he is the leader), a [Snifit](http://en.wikipedia.org/wiki/Snifit) named Simon (who always says "Simon Says" at the beginning of his sentences), a [Magic 8 Ball](http://en.wikipedia.org/wiki/Magic 8 Ball) which is actually a modified pallete swap of [Kirby](http://en.wikipedia.org/wiki/Kirby_(Nintendo)] and only speaks in phrases that an 8-Ball wouold say if one were to shake it, and the Narrative Guy.
