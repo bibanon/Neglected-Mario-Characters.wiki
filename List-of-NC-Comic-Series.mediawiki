@@ -1,4 +1,4 @@
-(needs fixing (and final post dates need uploading), link everything to the github pages site)
+:_(needs fixing (and final post dates need uploading), link everything to the github pages site)_
 
 The comics are divided into several series which, viewed in sequence, features an ongoing storyline for NC. However, due to the nature of one project starting and continuing for years while other projects are run, the storylines often cross unnaturally, meaning it is often best read in the publishing sequence.  In addition to the series, NC has many single-part comics.
 
@@ -7,7 +7,7 @@ The comics are divided into several series which, viewed in sequence, features a
 [[http://bibanon.github.io/Neglected-Mario-Characters/eluigi/4/comix4_2.png|thumb|A scene from the comic]]
 * Written by Jay Resop
 * Started September 6, 1998
-Ended November 25 1998
+* Ended November 25 1998
 * Special edition started June 18, 2004
 Special edition last update posted June 18, 2004
 
