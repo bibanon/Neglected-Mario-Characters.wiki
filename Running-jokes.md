@@ -20,7 +20,7 @@
   * Sometimes, these are called _"Gags about running."_  This is evident in the 50th Short and the 2004 NC Presidential Election.
 * **Breaking the [fourth wall](http://en.wikipedia.org/wiki/fourth wall).**
   * An example of this is in [Bill and Fred's Quazi-Mediocre Adventure](http://bibanon.github.io/Neglected-Mario-Characters/comixm.html#Bandf),  when Fred says something about the environment, Bill says "It must be what Jay Resup thinks (that) looks like." Then Fred says "Didn't we already kill Jay Resup?" In this, Bill talks of the author Jay, and Fred is talking about the character Jay.
-* **Fred vs. the Kirby family.
+* **Fred vs. the Kirby family.**
   * Fred, for some reason, always blows up kirby within five frames. Possibly because he was defeated by "Jirby" on planet Popstar.**
 * **The game [Mario Is Missing](http://en.wikipedia.org/wiki/Mario Is Missing)**
   * It is Jay's least favorite game, and thus he makes fun of it quite often in NC Comix.
