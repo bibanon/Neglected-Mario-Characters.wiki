@@ -22,3 +22,4 @@ Neglected Mario Characters
   * [SMBHQ NC](http://smbhq.com/nc)
   * [[Proposed Wikipedia Page]]
   * [SMBHQ](http://www.smbhq.com)
+  * [TVTropes - WebComic/Neglected Mario Characters](http://tvtropes.org/pmwiki/pmwiki.php/WebComic/NeglectedMarioCharacters)
